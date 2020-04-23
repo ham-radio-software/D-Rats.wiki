@@ -105,8 +105,28 @@ C:\Program Files\ThinkPad\Bluetooth Software\;C:\Program Files\ThinkPad\Bluetoot
 C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Common Files;C:\Python27;C:\Python27\Scripts;c:\gtk\bin
 
 -----------------------
+COMPILING ON MS-WINDOWS XP
+-----------------------
+NOTE: D-Rats sources can be compiled on any windows platform but, when copied to other PC it will work *NOT* reliably with known issues related to:
+- GTK windows layout and events
+- Networking (eg. for map tiles and Ratflects connectivity )
+
+To get a compiled version it needs to have Windows XP with a certain version of network Dlls, if updated will just not work properly.
+
+To compile for MS Windows: launch the "distXP.bat", this will create the "dist" folder within the source code 
+
+*DLLs to be removed from Dist folder* 
+These Dlls shall be deleted from the "dist" folder in order to have a working networking
+- dnsapi.dll
+- imm32.dll
+- netapi32.dll
+- ws2_32.dll
+- wsock32.dll
+
+-----------------------
 EXECUTE THE D-RATS APPLICATION on Windows
 
 To execute the d-rats application:
 
-    C:\cd d-rats-3.3.4\:> python d-rats.py
+    C:\cd d-rats-source-code-folder\
+    C:> python d-rats.py
