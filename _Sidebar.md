@@ -1,3 +1,0 @@
-End Users
-Programmers
-Development notes
