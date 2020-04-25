@@ -3,12 +3,12 @@ If you are new to D-RATS, set up these items first.
 Press [ALT+P] to open the config window.
 
 1.	Under Preferences, be sure your callsign is correct.
-	Personalize the Sign-on, Sign-off and Ping reply messages.
-        
-        Note: if you plan to use Winlink beware that the Callsing shall be matching your SSID on Winlink
+Personalize the Sign-on, Sign-off and Ping reply messages.
+Note: if you plan to use Winlink beware that the Callsing shall be matching your SSID on Winlink
 
-
-2.	Under GPS, Set your latitude and longitude.
+2.	Under "Gps config", Set your latitude and longitude.
+also update your "default GPS comment" clicking the DPRS button and set an icon of your choice
+Note: this last point shall be done every time you change your Callsing to avoid annoyng yellow messages in the chat about checksum
 
 3.	Under Appearance, type your callsign on the Notice Reg Ex line.
 
