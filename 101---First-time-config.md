@@ -8,7 +8,7 @@ Note: if you plan to use Winlink beware that the Callsing shall be matching your
 
 2.	Under "Gps config", Set your latitude and longitude.
 also update your "default GPS comment" clicking the DPRS button and set an icon of your choice
-Note: this last point shall be done every time you change your Callsing to avoid annoyng yellow messages in the chat about checksum
+Note: this last point shall be done every time you change your Callsing to avoid annoying yellow messages in the chat about checksum
 
 3.	Under Appearance, type your callsign on the Notice Reg Ex line.
 
