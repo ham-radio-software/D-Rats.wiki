@@ -11,19 +11,35 @@ Important is to browse in advance the location of interest or bulk download the 
 more infos:
 http://wiki.openstreetmap.org/wiki/Tiles
 
-In the preferences it is now possible to indicate a different map server where to get the map tiles:
+** BASE MAP **
+In the preferences it is now possible to indicate a different map server where to get the map tiles - options for the base map could be:
 
-    Openstreetmap:    (standard)
+*  Openstreetmap:    (standard from openstreet map - works depending locations)
     http://tile.openstreetmap.org
 
--    Mapquest:
+* Openstreetmap Germany (standard MAP from openstreet map - works depending locations)
+https://tile.openstreetmap.de/
+
+*   Mapquest:
     http://otile1.mqcdn.com/tiles/1.0.0/osm/
     http://otile2.mqcdn.com/tiles/1.0.0/osm/
     http://otile3.mqcdn.com/tiles/1.0.0/osm/
     http://otile4.mqcdn.com/tiles/1.0.0/osm/
-           
-    CycleMap
+  
+
+
+There is also support for maps protected with the API Key, like the one from thunderforest (yes, you need to register and get your own API Key): 
+* CycleMap
     http://a.tile.thunderforest.com/cycle
+
+* Landscape
+
+
+Note - as of 0.3.5 the default API Key is mine personal with a char changed. For time being I am keeping it as I am lazy (I will never recall that by heart) and it is easier for me to have it there, especially when I need to test maps on a new compile and I don’t have it stored for copy paste.
+
+
+
+** Donwloading maps **
 
 NOTE: The D-Rats Mapdownloader application has been discontinued -- please use one of
 the exisitng opensource tools to download the maps tiles to use offline in D-Rats .
