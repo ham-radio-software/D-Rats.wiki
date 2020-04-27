@@ -25,7 +25,7 @@ https://tile.openstreetmap.de/
     http://otile3.mqcdn.com/tiles/1.0.0/osm/
     http://otile4.mqcdn.com/tiles/1.0.0/osm/
   
-##Other maps
+## Other maps
 
 There is also support for maps protected with the API Key, like the one from thunderforest (yes, you need to register and get your own API Key)  CycleMap, landscape and outdoor.
 
