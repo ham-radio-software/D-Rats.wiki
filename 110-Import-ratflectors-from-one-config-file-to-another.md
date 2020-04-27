@@ -11,8 +11,11 @@ Here is a way to transfer all the ratflectors without re-entering all the info a
 4) go at the end of the file, you will find a section "ports",
 
 `[ports]`
+
 `ports_0 = True,net:k3pdr.dstargateway.org:9000,,False,False,K3PDR`
+
 `ports_1 = False,net:localhost:9000,,False,False,Local RATflector`
+
 `ports_2 = True,net:ref.d-rats.com:9000,,False,False,RAT`
 
 4) copy all the lines of interest and and paste in the config file
