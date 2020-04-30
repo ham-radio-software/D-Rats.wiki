@@ -13,11 +13,14 @@ http://wiki.openstreetmap.org/wiki/Tiles
 ## BASE MAP
 In the preferences it is now possible to indicate a different map server where to get the map tiles - options for the base map could be:
 
-*  Openstreetmap:    (standard from openstreet map - works depending locations)
+* Openstreetmap    (standard from openstreet map - works depending locations)
     http://tile.openstreetmap.org
 
 * Openstreetmap Germany (standard MAP from openstreet map - works depending locations)
 https://tile.openstreetmap.de/
+
+Note: default BASE US map is in German and English. This can be tuned changing  https://tile.openstreetmap.de/ to a different one (recall that https://tile.openstreetmap.org/ doesn't allow acces from applications like D-Rats anymore), then use the Map menu of the Map window to “delete the local map cache”, then to “refresh” it from the .org source.
+
 
 *   Mapquest:
     http://otile1.mqcdn.com/tiles/1.0.0/osm/
@@ -55,3 +58,17 @@ When downloaded just move the tile folders under the right map folder in D.Rats,
 
          Base map:     C:\Users\<username>\AppData\Roaming\D-RATS\maps\base
          Cycle map:    C:\Users\<username>\AppData\Roaming\D-RATS\maps\cycle
+
+## Errors related to Map in the log
+
+About the error:
+
+GError: Couldn't recognize the image file format for file 'C:\Users\jspit\AppData\Roaming\D-RATS-EV\maps\base\12/1170/1552.png'
+
+and in the map window a Red X will be displayed in the place of the map tile.
+
+This depends by the fact that that specific png got corrupted … so d-rats complains that the png file cannot be loaaded and diplayed in the map – just after that message the latest version deletes the corrupted file so to force a new download next time that map window is refreshed (you can test changing zoom to another level and getting back)
+
+Additional note: In case of the https://tile.openstreetmap.org/ the png files are all corrupted in the sense that the server returns an invalid file for being displayed, ….So red x are the normal behaviour.
+
+
