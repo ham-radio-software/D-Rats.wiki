@@ -36,14 +36,14 @@ note: pay attention to not duplicate the [ports] section title
  ports_4 = False,/dev/ttyUSB0,9600,True,True,IC2820 ttyUSB0
  ports_5 = False,COM1,38400,True,True,ICOM E-92D COM1
  ports_6 = False,COM2,9600,True,True,ICOM ID-51 COM2
- ports_7 = False,net:w5sf.ratflector.com:9000,,True,False,MEXICO
 
+ ports_7 = False,net:w5sf.ratflector.com:9000,,True,False,MEXICO
  ports_8 = False,net:n1kxj.ddns.net:9000,,True,False,New Englad
  ports_9 = False,net:52.87.128.252:9000,,True,False,North Carolina ARES
-
  ports_10 = False,net:dcs007.xreflector.net:9000,,True,False,EUROPE Netherlands
  ports_11 = False,net:sewx.ratflector.com:9000,,True,False,SE WX Net
  ports_12 = False,net:hs0zer.no-ip.com:9000,,True,False,THAILAND Bangkok
+
  ports_13 = False,net:alabama.ratflector.com:9000,,True,False,USA ALABAMA
  ports_14 = False,net:drats.auburn.edu:9000,,True,False,USA Alabama Statewide ARES
  ports_15 = False,net:cfl.ratflector.net:9000,,True,False,USA Central Florida
