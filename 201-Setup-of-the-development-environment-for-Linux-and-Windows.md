@@ -89,6 +89,10 @@ Some libraries need to be installed after getting the source code in tar.gz file
 - greenlet-0.4.5-py2.7-win32.egg
 - jinja2-master.zip
 
+
+install also:
+- six
+- six.htmlentitydefs
 -----------------------
 SETTING THE PATH VARIABLE ON MS-WINDOWS
 
