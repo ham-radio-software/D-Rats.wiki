@@ -21,8 +21,19 @@ under Ignore RegEx, have this string:
 
 SURE you have a single blank space after \[QST\] and before \[CQCQCQ\] -- otherwise, D-Rats will CRASH. Then, on the filters, for the QST's, enter [QST] and press <ENTER>. 
 
-For the CQ's, enter CQCQCQ: and press <ENTER>. Then, there will be separate deals next to the Main room of whatever reflector you are on. When a QST or a CQ comes in, the color of those filters will change to red, and you just click on the desired one to view them.
 
+Having removed the QST and CQCQCQ fromthe main chat window, it is possible to add them into a separate tab in the Chat creating a "Filter":
+
+Under Chat, click on Add Filter 
+
+For QST, enter [QST] and press <ENTER>. 
+For CQ, enter CQCQCQ: and press <ENTER>. 
+
+In this way when a QST or CQ comes in, it will go into these “filters” and the text will turn red. 
+
+Click on the QSTbutton to view the QST’s or CQ’s from other stations.
+
+To remove the filter, click on Remove Filter...but be sure to remove that from the Ignore RegEx. 
 
 ## Other setup
 
