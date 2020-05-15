@@ -11,3 +11,7 @@ Then, going to the Chat, create QST area, you can setup the weather QST with 2 o
 - “Forecast” will query openweather and provide the weather forecasts for the next 5 days
 
 WHEN you have created it, pay attention if the location reported is the one that you expect checking its coordinates!
+
+In the US there are many cities with the same exact name in different states. Also, rarely, there are two cities in the same state with the same name. 
+
+The state can be added to provide more accurate location using City,State_code,Country_code , e.g. using "Dayton,OH,US". 
