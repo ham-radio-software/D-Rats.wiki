@@ -10,6 +10,13 @@ Then, going to the Chat, create QST area, you can setup the weather QST with 2 o
 - “Current” will query openweather and provide the current weather in the location (Milano in the example)
 - “Forecast” will query openweather and provide the weather forecasts for the next 5 days
 
+To get data in API for both current weather and forecast in Fahrenheit just add units=imperial parameter into your API call like in this example: 
+
+London&units=imperial 
+
+so this will produce a query like:
+api.openweathermap.org/data/2.5/weather?q=London&units=imperial
+
 WHEN you have created it, pay attention if the location reported is the one that you expect checking its coordinates!
 
 In the US there are many cities with the same exact name in different states. Also, rarely, there are two cities in the same state with the same name. 
