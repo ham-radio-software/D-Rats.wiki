@@ -23,7 +23,7 @@ In the US there are many cities with the same exact name in different states. Al
 
 The state can be added to provide more accurate location using City,State_code,Country_code , e.g. using "Dayton,OH,US". 
 
-
+# Issue with Openweather SSL certificates
 Notes from Glen Streker:
 The openweathermap function kept returning an SSL Certificate Validation Failed error in the debug.log and would not display the weather information.
 Solution: In the Cordana search bar type "Internet Options". When it comes up, go to the Security section and make sure Use SSL 3.0 is checked. Then go into D-Rats Preferences, Chat, and remove the https:// on the openweathermap.org URL and replace with http:// with the s removed. Reboot the system and reload. Under QSTs create an OpenWeather QST. You must use the format "city name,state,country in order for it to work properly. Be aware if calling for forecasts instead of the current weather condition the return will be extensive.
