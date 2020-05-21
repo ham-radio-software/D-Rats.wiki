@@ -72,3 +72,5 @@ This depends by the fact that that specific png got corrupted … so d-rats comp
 Additional note: In case of the https://tile.openstreetmap.org/ the png files are all corrupted in the sense that the server returns an invalid file for being displayed, ….So red x are the normal behaviour.
 
 
+Notes from Glen Strecker:
+To use the maps, the BaseMap server URL needed to be changed from https;//a.tile.openstreetmap.org/ to https://a.tile.openstreetmap.de/. The .org site would not work. In order to use the other maps, cycle, landscape, or outdoors, you must first go to thunderforest.com and obtain their free API. The API string should read "?apikey=" followed by the API you obtain from their site. Report position timestamps on map should remain off unless you are wanting to use D-Rats in a mobile environment as it will create too much data.
