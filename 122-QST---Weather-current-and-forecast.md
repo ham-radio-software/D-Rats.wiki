@@ -21,7 +21,31 @@ WHEN you have created it, pay attention if the location reported is the one that
 
 In the US there are many cities with the same exact name in different states. Also, rarely, there are two cities in the same state with the same name. 
 
-The state can be added to provide more accurate location using City,State_code,Country_code , e.g. using "Dayton,OH,US". 
+## Getting the right location
+The state can be added to provide more accurate location using City,State_code,Country_code , 
+
+e.g. 
+using "Sparta,GR" output will be:
+
+`[10:27:03] [My RAT flector (on localhost)] IZ2LXI-L: [QST] Current weather at Sparta - GR lat: 37.08 Lon: 22.43 `
+`Conditions: scattered clouds`
+`Current Temperature: 23.03 C (73.18 F) `
+`Minimum Temperature: 22.93 C (73.00 F) `
+`Maximum Temperature: 23.15 C (73.40 F) `
+`Humidity: 56 % `
+`Pressure: 1015 hpa `
+`Wind Speed: 3.60 km/hr`
+
+
+using "Sparta,MI,US" output will be:
+`[10:26:29] [My RAT flector (on localhost)] IZ2LXI-L: [QST] Current weather at Sparta - US lat: 43.16 Lon: -85.71 `
+`Conditions: overcast clouds`
+`Current Temperature: 14.14 C (57.18 F) `
+`Minimum Temperature: 13.48 C (55.99 F) `
+`Maximum Temperature: 15.15 C (59.00 F) `
+`Humidity: 89 % `
+`Pressure: 1017 hpa `
+`Wind Speed: 2.51 km/hr`
 
 # Issue with Openweather SSL certificates
 Notes from Glen Streker:
