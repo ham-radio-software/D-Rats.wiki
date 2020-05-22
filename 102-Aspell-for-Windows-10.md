@@ -1,4 +1,4 @@
-Aspell Windows 10 for D-Rats
+## **Aspell Windows 10 for D-Rats**
 
 Download Aspell and the Aspell word dictionary for your language from:
 http://aspell.net/win32  
@@ -15,7 +15,7 @@ The installation location is: C:\Program Files (x86)\Aspell
 The Aspell executable is located in C:\Program Files (x86)\Aspell\bin
 A path to the Aspell executable must be added to the Windows 10 "Path" environment variable in order for D-Rats to use it.
 
-To add C:\Program Files (x86)\Aspell\bin to the "Path" environment variable, perform the following:
+_**To add C:\Program Files (x86)\Aspell\bin to the "Path" environment variable, perform the following:**_
 
 -- Type "env" (no quotations) in the Cortana 'Type here to search' box in the taskbar, usually at the bottom of the screen.  
 -- "Edit the system environment variables" will appear with "Open" below it.  
@@ -34,7 +34,7 @@ To add C:\Program Files (x86)\Aspell\bin to the "Path" environment variable, per
 -- Click "Add"   
 -- Type or paste "C:\Program Files (x86)\Aspell\bin" (no quotations) in the line.  
 
--- Locate the word "Path" in the bottom white area titiled "System variables".  
+-- Locate the word "Path" in the bottom white area titled "System variables".  
 -- Click once on the Path line to highlight it.  
 -- Click the "Edit" button  
 -- A new "Edit environment variable window will pop up.  
@@ -46,14 +46,14 @@ To add C:\Program Files (x86)\Aspell\bin to the "Path" environment variable, per
 -- Click "OK" on the "Environment Variables" setting window  
 -- Click "OK" on the "System Properties" window  
 
-To verify that the path includes the Aspell folder perform the following:  
+_**To verify that the path includes the Aspell folder perform the following:**_
 
 -- Type "cmd" (no quotations) in the Cortana 'Type here to search' box in the taskbar, usually at the bottom of the screen.  
 -- After the Command window pops up type "echo %PATH%" (no quotations)  
--- A long string of chracters of the path should appear with C:\Program Files (x86)\Aspell\bin, at the end.  
+-- A long string of characters of the path should appear with C:\Program Files (x86)\Aspell\bin, at the end.  
 -- This means that Aspell is in the path and D-Rats can use it.   
 
-To configure Aspell in D-Rats perform the following:  
+_**To configure Aspell in D-Rats perform the following:**_
 
 -- Open D-Rats Preferences under the File tab  
 -- Select Appearance  
@@ -61,4 +61,4 @@ To configure Aspell in D-Rats perform the following:
 -- Click Save  
 -- Restart D-Rats  
 
-Rev b -- Added section for adding aspell path to system variables section per KG5CEN  
+_Rev b -- Added section for adding aspell path to system variables section per KG5CEN_  
