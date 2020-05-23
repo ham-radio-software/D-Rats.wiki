@@ -14,7 +14,7 @@ section to create custom bins or "filters" to sort and contain status messages.
 
 ![](https://scontent-mxp1-1.xx.fbcdn.net/v/t1.0-0/p180x540/96358376_1377392622457060_6425783219601276928_o.jpg?_nc_cat=108&_nc_sid=b9115d&_nc_ohc=Md4Lq0JwIscAX-IDBD6&_nc_ht=scontent-mxp1-1.xx&_nc_tp=6&oh=4af95521276238f172509f22aa4db82b&oe=5EDF44C8)
 
-## Hiding QST messages 
+## Changing text coloring for QST and CQ messages 
 
 Under Preferences -> Appearance, then 
 under Ignore RegEx, include this string: 
@@ -36,7 +36,7 @@ In this way when a QST or CQCQCQ comes in, it will go into these “filter” ta
 
 Click on the QST button to view the QST’s or CQCQCQ’s from other stations.
 
-To remove the filter, click on Remove Filter...but be sure to remove that from the Ignore RegEx. 
+To remove the filter, click on Remove Filter... the Ignore RegEx text appearance color will be activated for QSTs aand CQs. 
 
 ## More status messages are now working, -> More filters can be created  
 As recent d-rats development reactivates functions within d-rats, more status messages are possible to fill the "Main" Chat window. The status messages may include [QST], CQCQCQ, and weather reports. In addition, as more d-rats functions are reactivated, more d-rats users are rediscovering d-rats. This creates even more status messages such as "Now Online", "Now Offline", and "Now Unattended". There is nothing wrong with status messages. They can provide useful information. However, on popular internet ratflectors, the large amount of status messages can make it difficult to have a conversation in the "Main" Chat window. There is the Private Chat filter, but this filter is not widely used. Another way to de-clutter the "Main" Chat window and only see conversations between stations is by using filters.  
@@ -49,7 +49,7 @@ The following filters can be created and will filter most of the status traffic 
     Now Offline   
     Now Unattended   
 
-As status messages are diverted to filters, the filter button text will turn red indicating a status message has been filtered and can be viewed. The text will turn black after the filter content is viewed. If a filter needs to be temporarily disabled, just click on the filter, then click "Remove Filter" at the top of the Chat window. So, give these filters a try and see if they make using d-rats a more pleasurable experience.   
+As status messages are diverted to filters, the filter button text will turn red indicating a status message has been filtered and can be viewed. The text will turn black after the filter content is viewed. If a filter needs to be temporarily disabled, just click on the filter, then click "Remove Filter" at the top of the Chat window. So, give these filters a try and see if they make using d-rats a more pleasurable experience.    
 
 ## Other setup
 
