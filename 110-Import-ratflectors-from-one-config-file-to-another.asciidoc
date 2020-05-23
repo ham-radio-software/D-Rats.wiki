@@ -28,17 +28,17 @@ Note: Pay attention to not duplicate the [ports] section title.
 
 
 ***
-## Partial list of the ratflectors 
+## Partial list of the ratflectors
 
  [ports]
  ports_0 = True,net:ref.d-rats.com:9000,,True,True,RAT
- ports_2 = False,net:localhost:9000,,False,False,My RAT flector (on localhost)
+ ports_2 = False,net:localhost:9000,,False,False,My RATflector (on localhost)
  ports_3 = False,net:127.0.0.1:14550,,True,False,APRS (on Localhost)
  ports_4 = False,/dev/ttyUSB0,9600,True,True,IC2820 ttyUSB0
  ports_5 = False,COM1,38400,True,True,ICOM E-92D COM1
  ports_6 = False,COM2,9600,True,True,ICOM ID-51 COM2
  ports_7 = False,net:w5sf.ratflector.com:9000,,True,False,MEXICO
- ports_8 = False,net:n1kxj.ddns.net:9000,,True,False,New Englad
+ ports_8 = False,net:n1kxj.ddns.net:9000,,True,False,New England
  ports_9 = False,net:52.87.128.252:9000,,True,False,North Carolina ARES
  ports_10 = False,net:dcs007.xreflector.net:9000,,True,False,EUROPE Netherlands
  ports_11 = False,net:sewx.ratflector.com:9000,,True,False,SE WX Net
@@ -68,4 +68,4 @@ Note: Pay attention to not duplicate the [ports] section title.
  ports_35 = False,net:n1rcw.ddns.net:9000,,True,False,WX - n1rcw
  ports_36 = False,net:dcs007.ratflector.com:9000,,True,False,WX dcs007
  ports_37 = False,net:wa7dre.ratflector.com:9000,,True,False,XLX - WA7DRE
- ports_38 = False,net:pldares.ratflector.com:9000,,True,False,PAULDIN
+ ports_38 = False,net:pldares.ratflector.com:9000,,True,False,PAULDING
