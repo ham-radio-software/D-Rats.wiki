@@ -10,7 +10,7 @@ This will turn off the status updates in chat. However, it may be desirable to
 see some status updates. If this is the case, then use instructions in the following
 section to create custom bins or "filters" to sort and contain status messages.
 
-## Hiding yellow messages related to malformed gps fixes + CQCQCQ
+## Hiding yellow messages related to malformed gps fixes & CQCQCQ
 
 ![](https://scontent-mxp1-1.xx.fbcdn.net/v/t1.0-0/p180x540/96358376_1377392622457060_6425783219601276928_o.jpg?_nc_cat=108&_nc_sid=b9115d&_nc_ohc=Md4Lq0JwIscAX-IDBD6&_nc_ht=scontent-mxp1-1.xx&_nc_tp=6&oh=4af95521276238f172509f22aa4db82b&oe=5EDF44C8)
 
