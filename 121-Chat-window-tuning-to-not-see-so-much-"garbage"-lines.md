@@ -1,12 +1,14 @@
-D-Rats can be tuned to avoid getting "garbage" lines in the chat window, like these related to stations going online/offline or malformed gpos fixes.
+D-Rats can be tuned to avoid getting "garbage" lines in the chat window, like these related to stations going online/offline or malformed gps fixes.
 
 ## Hiding stations alerts on stations going online or offline
 
 ![](https://scontent-mxp1-1.xx.fbcdn.net/v/t1.0-9/96293600_1377392625790393_3129300570431553536_o.jpg?_nc_cat=105&_nc_sid=b9115d&_nc_ohc=hU6TDsI-gEYAX_h5_6H&_nc_ht=scontent-mxp1-1.xx&oh=027ce10536ea458474652b6f761f9383&oe=5EE0342E)
 
 Go to setting under  Preferences -> Chat
-you can "uncheck" the box that says "Show Status Updates In Chat"
-That will turn off the status updates in chat. 
+you can "uncheck" the box that says "Show Status Updates In Chat".  
+This will turn off the status updates in chat. However, it may be desirable to
+see some status updates. If this is the case, then use instructions in the following
+section to create custom bins or "filters" to sort and contain status messages.
 
 ## Hiding yellow messages related to malformed gps fixes + CQCQCQ
 
@@ -19,7 +21,7 @@ under Ignore RegEx, have this string:
 
 \[QST\] \[CQCQCQ\] 
 
-SURE you have a single blank space after \[QST\] and before \[CQCQCQ\] -- otherwise, D-Rats will CRASH. Then, on the filters, for the QST's, enter [QST] and press <ENTER>. 
+Please be sure that you have a single blank space after \[QST\] and before \[CQCQCQ\] -- otherwise, D-Rats will CRASH. Then, on the filters, for the QST's, enter [QST] and press <ENTER>. 
 
 
 Having removed the QST and CQCQCQ fromthe main chat window, it is possible to add them into a separate tab in the Chat creating a "Filter":
