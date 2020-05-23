@@ -9,7 +9,7 @@ Here is a way to transfer all the ratflectors without re-entering all the info i
 
 3) open the d-rats.config file with notepad (or any other editor)
 
-4) go at the end of the file, you will find a section "ports", like this:
+4) go at the end of the file, you will find a section "ports", like this:  
 
  [ports]
  ports_0 = True,net:k3pdr.dstargateway.org:9000,,False,False,K3PDR
@@ -18,7 +18,8 @@ Here is a way to transfer all the ratflectors without re-entering all the info i
 
 4) copy all the lines of interest and and paste in the config file
 
-5) open the new config file from the D-Rats-Ev config directory, usually something like:
+5) open the new config file from the D-Rats-Ev config directory, usually something like:  
+
      C:\Users\YOUR NAME\AppData\Roaming\D-RATS-EV\d-rats.config
 
 and paste the lines in the same section at the end of the file
