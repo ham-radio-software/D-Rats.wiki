@@ -24,7 +24,7 @@ Here is a way to transfer all the ratflectors without re-entering all the info i
 
 and paste the lines previously copied into the same section at the end of the config file.
 
-Note: Pay attention to not duplicate the [ports] section title. In addition, you may select more radtflectors form the partial list below. Do not worry about the port numbering. D-rats will renumber the ports when d-rats is launched. 
+Note: Pay attention to not duplicate the [ports] section title. In addition, you may select more ratflectors from the partial list below. Do not worry about the port numbering. D-rats will renumber the ports when d-rats is launched. 
 
 
 ***
