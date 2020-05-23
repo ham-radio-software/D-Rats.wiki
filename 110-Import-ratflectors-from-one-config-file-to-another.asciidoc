@@ -1,4 +1,4 @@
-Here is a way to transfer all the ratflectors without re-entering all the info in via the D-Rats interface (particularly useful if you have multiple d-rats to keep aligned).
+Here is a way to transfer all the ratflectors without re-entering all the info in via the D-Rats Preferences-Radio interface (particularly useful if you have multiple d-rats to keep aligned).
 
 1) Go to the D-Rats config directory, usually something like:  
 
@@ -16,15 +16,15 @@ Here is a way to transfer all the ratflectors without re-entering all the info i
  ports_1 = False,net:localhost:9000,,False,False,Local RATflector
  ports_2 = True,net:ref.d-rats.com:9000,,False,False,RAT
 
-4) Copy all the lines of interest and paste into the config file.
+4) Copy all the lines of interest and be ready to paste into the config file of the other d-rats instance.
 
 5) Open the new config file from the D-Rats-EV config directory, usually something like:  
 
      C:\Users\YOUR NAME\AppData\Roaming\D-RATS-EV\d-rats.config
 
-and paste the lines in the same section at the end of the file.
+and paste the lines previously copied into the same section at the end of the config file.
 
-Note: Pay attention to not duplicate the [ports] section title.
+Note: Pay attention to not duplicate the [ports] section title. In addition, you may select more radtflectors form the partial list below. Do not worry about the port numbering. D-rats will renumber the ports when d-rats is launched. 
 
 
 ***
