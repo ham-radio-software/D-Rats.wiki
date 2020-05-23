@@ -38,7 +38,7 @@ Click on the QST button to view the QST’s or CQCQCQ’s from other stations.
 
 To remove the filter, click on Remove Filter... the Ignore RegEx text appearance color will be activated for QSTs aand CQs. 
 
-## More status messages are now working, -> More filters can be created  
+## More status messages working, -> More filters needed  
 As recent d-rats development reactivates functions within d-rats, more status messages are possible to fill the "Main" Chat window. The status messages may include [QST], CQCQCQ, and weather reports. In addition, as more d-rats functions are reactivated, more d-rats users are rediscovering d-rats. This creates even more status messages such as "Now Online", "Now Offline", and "Now Unattended". There is nothing wrong with status messages. They can provide useful information. However, on popular internet ratflectors, the large amount of status messages can make it difficult to have a conversation in the "Main" Chat window. There is the Private Chat filter, but this filter is not widely used. Another way to de-clutter the "Main" Chat window and only see conversations between stations is by using filters.  
 
 The following filters can be created and will filter most of the status traffic from the "Main" Chat:    
