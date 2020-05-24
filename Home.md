@@ -5,7 +5,7 @@ This wiki aims at collecting all the information related to D-Rats for the progr
 It also will contain notes of interest for D-Rats users 
 
 
-any contribution is welcome!
+Any contribution is welcome!
 
-thanks
+Thanks
 
