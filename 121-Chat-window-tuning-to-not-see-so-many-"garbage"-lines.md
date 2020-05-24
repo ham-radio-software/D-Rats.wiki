@@ -49,7 +49,7 @@ The following filters can be created and will filter most of the status traffic 
     Now Offline   
     Now Unattended   
 
-As status messages are diverted to filters, the filter button text will turn red indicating a status message has been filtered and can be viewed. The text will turn black after the filter content is viewed. If a filter needs to be temporarily disabled, just click on the filter, then click "Remove Filter" at the top of the Chat window. So, give these filters a try and see if they make using d-rats a more pleasurable experience.    
+As status messages are diverted to filters, the filter button text will turn red indicating a status message has been filtered and can be viewed. The text will turn black after the filter content is viewed. If a filter needs to be temporarily disabled, just click on the filter, then click "Remove Filter" at the top of the Chat window. So, give these filters a try and see if they make using d-rats a more pleasurable experience. You can always delete them if you decide not to use them.    
 
 ## Other setup
 
