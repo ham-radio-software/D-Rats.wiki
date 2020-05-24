@@ -6,9 +6,7 @@ Subject: [d-rats] 0.3.9 beta 3" TO WORK ON UBUNTU 20.04
 
 ## HOW I GOT "d-rats 0.3.9 beta 3" TO WORK ON UBUNTU 20.04 _(Should work with earlier versions of d-rats as well.)_   
  
-1. I had done the following to get chirp working. Chirp has many of the same problems with 20.04 as does d-rats.
- 
-<https://dw1zws.com/how-to-install-chirp-on-ubuntu-20-04/>
+1. I had done the following to get chirp working. Chirp has many of the same problems with 20.04 as does d-rats. <https://dw1zws.com/how-to-install-chirp-on-ubuntu-20-04/>
  
 This basically involves downloading python-libxslt1, python-gtk2, python-serial, python-suds from <https://drive.google.com/open?id=1irLlhwTVlC8wO9OhSt3-9j943CyimhmM> and installing with dpkg.   
 
