@@ -69,11 +69,12 @@ https://api.openweathermap.org/data/2.5/weather?q=Sparta,MI,US&units=Imperial&ap
 This call works on the web.    
 
 However, this feature does not appear to work with the D-Rats program. To get the QST to add the units request, simply add "&units=Imperial" after the City,State,Country in the QST text. This seems like it would work, however, the URI that gets sent to Openweathermap includes percent encoded non-ascii characters.     
-***
-Edited 20200525
+
 For example: 
 https://api.openweathermap.org/data/2.5/weather?q=Sparta%2CMI%2CUS%26units%3Dimperial&appid=xxxx_api_key_goes_here_xxxx    
 is sent by D-Rats results in default metric data when using a browser, while    
 https://api.openweathermap.org/data/2.5/weather?q=Sparta,MI,US&units=imperial&appid=xxxx_apikey_goes_here_xxxx    
 typed by hand in a browser results in the correct imperial data.    
 
+***
+Edited 20200525
