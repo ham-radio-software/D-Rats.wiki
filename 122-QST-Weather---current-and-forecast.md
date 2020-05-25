@@ -77,4 +77,16 @@ https://api.openweathermap.org/data/2.5/weather?q=Sparta,MI,US&units=imperial&ap
 typed by hand in a browser results in the correct imperial data.    
 
 ***
+## Conversion of Metric to Imperial Units    
+D-Rats converts temperature in the Weather QST. The units of pressure (hpa - HectoPacals - milliBars) and wind velocity (km/hr - Kilometers per Hour) are provided in metric units. Hand conversion is possible by multiplying the metric unit by the conversion factor for each unit.    
+  
+The conversion factors are:    
+`1 hpa equals 0.02953 inches of mercury (inHg) `   
+`1 km/hr equals 0.539957 knots (kn - nautical miles per hour) `
+
+Here is a table of barometric pressure conversions (hpa-mb:       
+![Barometric Pressure Conversion Table](https://novalynx.com/images/barometric-pressure-table.jpg)   
+
+
+***
 Edited 20200525
