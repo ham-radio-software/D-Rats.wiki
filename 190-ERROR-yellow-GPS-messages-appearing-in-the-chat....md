@@ -1,5 +1,6 @@
 For those wondering about some yellow GPS messages appearing in the chat like
 
+![Example of "Yellow" Error](https://drive.google.com/file/d/1-_SFlNvu4StcIa1jnJeefQfoFo4XV-_G/view?usp=sharing)
 ![](https://drive.google.com/file/d/1-_SFlNvu4StcIa1jnJeefQfoFo4XV-_G/view?usp=sharing)
 
 ![](https://scontent-mxp1-1.xx.fbcdn.net/v/t1.0-0/s261x260/94132036_1361873607342295_4320272130911502336_o.jpg?_nc_cat=101&_nc_sid=dbeb18&_nc_ohc=Jf41t1IyM_oAX-_psj9&_nc_ht=scontent-mxp1-1.xx&_nc_tp=7&oh=3be24b887789e481975c77a21b7cd05b&oe=5EC7EACA)
