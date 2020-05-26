@@ -25,4 +25,4 @@ Solution is simple: just go to default GPRS comment:
 Also, the same happens if you configured DAPRS in the QST section. You must change it there, also, or it will give an error.
 
 ***
-lat edit 20200525
+last edit 20200525
