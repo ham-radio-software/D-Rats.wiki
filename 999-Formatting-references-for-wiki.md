@@ -3,7 +3,7 @@ bold or italic, adding images, and creating lists are just a few of the things w
 Markdown is just regular text with a few non-alphabetic characters thrown in, like # or *.
 
 
-## Formatting references    
+## Markdown Formatting References    
 GitHub Flavored Markdown (GFM) Spec  https://github.github.com/gfm/    
 Basic Writing and Formatting Syntax  https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax    
 Working with Advanced Formatting   https://help.github.com/en/github/writing-on-github/working-with-advanced-formatting    
