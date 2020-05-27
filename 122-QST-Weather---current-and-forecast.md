@@ -87,8 +87,11 @@ The conversion factors are:
 `1 hpa equals 0.02953 inches of mercury (inHg) `   
 `1 km/hr equals 0.539957 knots (kn - nautical miles per hour) `
 
-Here is a table of barometric pressure conversions (hpa-mb:       
+Here is a table of barometric pressure conversions (hpa-mb):       
 ![Barometric Pressure Conversion Table](https://novalynx.com/images/barometric-pressure-table.jpg)   
+
+Here is a conversion ruler of km/h to knots:   
+![Speed Conversion Ruler km/h and knots](https://cdn.inchcalculator.com/a/img/unit-conversion/knot-to-kilometer-per-hour-conversion-scale.png)   
 
 
 ***
