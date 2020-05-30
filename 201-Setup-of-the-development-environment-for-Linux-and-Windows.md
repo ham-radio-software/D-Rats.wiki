@@ -135,8 +135,7 @@ EXECUTE THE D-RATS APPLICATION on Windows
 To execute the d-rats application:
 
     C:\cd d-rats-source-code-folder\
-    C:> python d-rats.py
----
+    C:> python d-rats.py    
 
 ***
 Edited 20200530
