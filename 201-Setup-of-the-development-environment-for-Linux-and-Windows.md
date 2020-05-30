@@ -21,7 +21,7 @@ Common libraries
     - feedparser
     - libxml2
 
-ans also these libraries required by to export the gps positions in JSON:
+and also these libraries are required to export the gps positions in JSON:
     - flask
     - gevent:
           from http://www.gevent.org/ or
@@ -36,11 +36,11 @@ ans also these libraries required by to export the gps positions in JSON:
 -----------------------
 Developing on Ms-Windows 10/ 7 /.../xp .. XP!!
 -----------------------
-*** important NOTE: THE ONLY KNOWN WINDOWS INSTALLATION ABLE TO CREATE A WORKING COMPILED VERSION ON WINDOWS IS ... WINDOWS XP.
+*** Important NOTE: THE ONLY KNOWN WINDOWS INSTALLATION ABLE TO CREATE A WORKING COMPILED VERSION ON WINDOWS IS ... WINDOWS XP.
 THIS IS BECAUSE THE LIBRAIRES ORIGINALLY NEEDED DOES NOT WORK CORRECTLY WITH THE MORE RECENT DLLs RELATED TO NETWORK OF THE OPERATING SYSTEM ***
 
 Note: the source code of d-rats is quite dated, so use python 2.7 compiled 32 bit and 32 bit libraries
-(i did a try installing the 64 bit version of python, but wasn't able to find all the libraries needed at 64 bit)
+(I did a try installing the 64 bit version of python, but wasn't able to find all the libraries needed at 64 bit)
 
 *INSTALL PYTHON*
  - Python 2.7.X 32 bit:                         http://www.python.it/download/
@@ -51,13 +51,15 @@ Note: the source code of d-rats is quite dated, so use python 2.7 compiled 32 bi
  - gtk glade module:                            http://sourceforge.net/projects/gladewin32/
   
 *INSTALL ASPELL*
-from http://aspell.net/win32/:
-  Aspell-0-50-3-3-Setup.exe -                   http://ftp.gnu.org/gnu/aspell/w32/Aspell-0-50-3-3-Setup.exe
-  Aspell-en-0.50-2-3.exe - (English) -          http://ftp.gnu.org/gnu/aspell/w32/Aspell-en-0.50-2-3.exe
+from http://aspell.net/win32/:     
+  Aspell-0-50-3-3-Setup.exe -                   http://ftp.gnu.org/gnu/aspell/w32/Aspell-0-50-3-3-Setup.exe     
+  Aspell-en-0.50-2-3.exe - (English) -          http://ftp.gnu.org/gnu/aspell/w32/Aspell-en-0.50-2-3.exe     
   Aspell-it-0.50-2-3.exe - (Italian)
   
-      NOTE: in order to install the right dll for spell-checking refer to: 
-      http://www.d-rats.com/documentation/4-howtos/34-installing-spelling-support/
+NOTE: In order to install the right dll for spell-checking refer to:    
+
+http://www.d-rats.com/documentation/4-howtos/34-installing-spelling-support/   
+(at Wayback Machine capture at: http://web.archive.org/web/20100604220003/http://www.d-rats.com/documentation/4-howtos/34-installing-spelling-support )     
 
 *PYTHON LIBRARIES via installers*
  procure and install:
