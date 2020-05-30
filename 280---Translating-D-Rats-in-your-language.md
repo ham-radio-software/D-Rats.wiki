@@ -1,4 +1,4 @@
-The labels dictionaries used by D-Rats are translated using the gettext module using the dictionaties located into the "locales".
+The labels dictionaries used by D-Rats are translated using the gettext module using the dictionaries located into the "locales".
 
 the dictionaries are compiled in ".mo" but can be reversed to ".po" to be edited (e.g. with tool ("poedit"):
 
