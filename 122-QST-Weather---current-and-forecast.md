@@ -17,6 +17,13 @@ Once OpenWeather is selected, you can setup the weather QST with 2 options:
 - “Current” will query openweathermap and provide the current weather in a location (Sparta, in the example below)
 - “Forecast” will query openweathermap and provide the weather forecasts for the next 5 days. This creates a lot of text. So, please use the forecast feature sparingly. 
 
+***   
+## Remove previous Weather Underground (WU) QSTs from config file
+
+If you have weather QSTs using Weather Underground in the config file then please remove them. Use the QST remove feature and then check the config file to make sure Weather Underground QSTs `DO NOT` exist in the config file. See next paragraph for instructions on how to manually delete the Weather Underground QSTs.   
+
+The config file is located in a folder named `C:\Users\"Your_Name"\AppData\Roaming\D-RATS-EV` where `"Your_Name"` is the user name Windows uses for your PC. Use Windows File Explorer to find and open the folder. The config file, in the folder, is named `d-rats.config`  . Edit the file with an editor such as Notepad (right-click--Open With--More Apps--Notepad). Find the QSTs (usually near the bottom of the config file) and select the text containing reference to Weather Underground QSTs and then delete the text. Save the file. Restart D-Rats and check for correct operation.    
+
 ***
 ## Getting the location correct   
 When you have created the location request, pay attention to the location reported. Make sure it is the one that you expect by checking its coordinates in the resulting weather text!
