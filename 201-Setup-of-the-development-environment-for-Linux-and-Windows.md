@@ -21,17 +21,16 @@ Common libraries
     - feedparser
     - libxml2
 
-and also these libraries are required to export the gps positions in JSON:
-    - flask
-    - gevent:
-          from http://www.gevent.org/ or
-          > easy_install gevent
-          
-    - gevent-socketio
-          > easy_install gevent-socketio
+      and also these libraries are required to export the gps positions in JSON:   
+    
+     - flask   
+     - gevent:   
+          from http://www.gevent.org/ or > easy_install gevent   
+     - gevent-socketio
+            > easy_install gevent-socketio   
          
     - greenlet
-        > easy_install gevent-socketio
+           > easy_install gevent-socketio   
 
 -----------------------
 Developing on Ms-Windows 10/ 7 /.../xp .. XP!!
@@ -96,18 +95,19 @@ to compile code since from 0.3.8 install also:
 
 -----------------------
 SETTING THE PATH VARIABLE ON MS-WINDOWS
+-----------------------
 
-It seems that nasty things happen if you dont have the right order in the path variable. 
-especially if you install locall Python and the various libraries, you will easily end up in with a malfunctioning system
+It seems that nasty things happen if you dont have the right order in the path variable especially if you install local Python and the various libraries, you will easily end up with a malfunctioning system.
 
-Typical User variable path:
-C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon
+Typical User variable path: `C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon`
 
-Typical System variable path:
-C:\Windows\system32;C:\Program Files\Common Files\Microsoft Shared\Windows Live;C:\Program Files (x86)\Common Files\Microsoft Shared\Windows Live;
-C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\Windows Live\Shared;
-C:\Program Files\ThinkPad\Bluetooth Software\;C:\Program Files\ThinkPad\Bluetooth Software\syswow64;C:\Program Files\Microsoft\Web Platform Installer;
-C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Common Files;C:\Python27;C:\Python27\Scripts;c:\gtk\bin
+Typical System variable path:   
+   
+    C:\Windows\system32;C:\Program Files\Common Files\Microsoft Shared\Windows Live;C:\Program Files (x86)\Common Files\Microsoft Shared\Windows Live;
+    C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\Windows Live\Shared;
+    C:\Program Files\ThinkPad\Bluetooth Software\;C:\Program Files\ThinkPad\Bluetooth Software\syswow64;C:\Program Files\Microsoft\Web Platform Installer;
+    C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Common Files;C:\Python27;C:\Python27\Scripts;c:\gtk\bin     
+
 
 -----------------------
 COMPILING ON MS-WINDOWS XP
@@ -130,6 +130,7 @@ These Dlls shall be deleted from the "dist" folder in order to have a working ne
 
 -----------------------
 EXECUTE THE D-RATS APPLICATION on Windows
+-----------------------
 
 To execute the d-rats application:
 
