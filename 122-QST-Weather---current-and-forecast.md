@@ -10,10 +10,10 @@ https://openweathermap.org/api   is where you get the free api key after you sig
 Then, insert the `api key `  in Preferences->Chat->OpenWeather appid  and Save   
 The OpenWeather uri is left as the default of `https://api.openweathermap.org/data/2.5/ `   
 
-Next, go into to the Chat window, click the "+" next to "QSTs", then click "Add".  
+Next, go into the Chat window, click the "+" next to "QSTs", then click "Add".  
 
 A small dialog box will pop up. Use the down arrow next to the word "Text" to navigate to OpenWeather.  
-Once OpenWeather is selected, you can setup the weather QST with 2 options:   
+Once OpenWeather is selected, you can set up the weather QST with 2 options:   
 - “Current” will query openweathermap and provide the current weather in a location (Sparta, in the example below)
 - “Forecast” will query openweathermap and provide the weather forecasts for the next 5 days. This creates a lot of text. So, please use the forecast feature sparingly. 
 
