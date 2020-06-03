@@ -24,7 +24,7 @@ which causes the text for these status messages to be colored with the color sel
 
 Please be sure that you have a single blank space after \[QST\] and before \[CQCQCQ\] -- otherwise, D-Rats will CRASH. Then, on the filters, for the QST's, enter [QST] and press <ENTER>. 
 
-
+## Confining QSTs to a chat tab using a filter
 Having removed the QST and CQCQCQ from the main chat window, it is possible to add them into a separate tab in the Chat creating a "Filter":
 
 Under Chat, click on Add Filter 
@@ -51,8 +51,8 @@ The following filters can be created and will filter most of the status traffic 
 
 As status messages are diverted to filters, the filter button text will turn red indicating a status message has been filtered and can be viewed. The text will turn black after the filter content is viewed. If a filter needs to be temporarily disabled, just click on the filter, then click "Remove Filter" at the top of the Chat window. So, give these filters a try and see if they make using d-rats a more pleasurable experience. You can always delete them if you decide not to use them.    
 
+# Chat colors and Ignoring messages
+In addition to creating a [QST] filter, go to Preferences>Appearance and enter \[QST] on the ignore line. This will do two things. First, [QST]s will change to the Ignore color. Secondly, the Chat sound will be suppressed. While you are on that page, enter your callsign on the Notice line, followed by (?i). Any text containing your callsign (upper case or lower case) will change to the Notice color. Another way to clean up your screen is to disable "Show status updates in chat" on the Chat page.
+
 ## Other setup
-
 This is also in a file called "Mode Overview.PDF" that you can get at www.theweatherwonder.com/elk.htm -- and that's also where you can get a list of selected D-Star, D-Rats, and Echolink Nets, with links to DMR, CQ100, D-Star HF, and HamSphere Nets...along with some other files. 
-
-For some "ham humor", download "The Triple Play" and "The E.D. Net" (hi hi).
