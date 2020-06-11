@@ -23,13 +23,19 @@ Note: This last point shall be done every time you change your Callsign to avoid
 	Set Warmup Length to 16.
 	Set Warmup Timeout to 0.
 
-        Note 1: These settings should be "by default" starting with version 0.3.6.
+Note 1: These settings should be "by default" starting with version 0.3.6.
+Note 2: Pending on whether you are going to use the RADIO, the NET or even a TNC you have to adjust so that the transfer is the most effective:
+* 1.024 to NET, 
+* 512 to RADIO or TNC
 
-        Note 2: Pending on whether you are going to use the RADIO, the NET or even a TNC you have to adjust so that the transfer is the most effective. 1.024 to NET, 512 to RADIO or TNC .
-•	Warmup Length: The number of bytes to prefix to each packet after a period of idle. This may help to "warm up" a handheld radio on the receiving end that is in power save mode. Revert resets value to default settings.
-•	Warmup timeout: The number of seconds between transmissions that is considered to be "idle", thus causing the next transmission to include the prefix pad, as described above. Revert resets value to default settings.
-•	Force transmission delay: Always wait this many seconds before transmitting a packet. Revert resets value to default settings.
+Warmup Length: 
+The number of bytes to prefix to each packet after a period of idle. This may help to "warm up" a handheld radio on the receiving end that is in power save mode. Revert resets value to default settings.
 
+Warmup timeout: 
+The number of seconds between transmissions that is considered to be "idle", thus causing the next transmission to include the prefix pad, as described above. Revert resets value to default settings.
+
+Force transmission delay: 
+Always wait this many seconds before transmitting a packet. Revert resets value to default settings.
 
 7.	Click Save to close the config window.
 
