@@ -32,16 +32,19 @@ Note: This last point shall be done every time you change your Callsign to avoid
 
         Warmup Length: 
         The number of bytes to prefix to each packet after a period of idle. 
-        this may help to "warm up" a handheld radio on the receiving end that is in power save mode.
+        this may help to "warm up" a handheld radio on the receiving end 
+        that is in power save mode.
         Revert resets value to default settings.
 
         Warmup timeout: 
-        The number of seconds between transmissions that is considered to be "idle", 
-        thus causing the next transmission to include the prefix pad, as described above. 
+        The number of seconds between transmissions that is considered to 
+        be "idle", thus causing the next transmission to include the prefix pad, 
+        as described above. 
         Revert resets value to default settings.
 
         Force transmission delay: 
-        Always wait this many seconds before transmitting a packet. Revert resets value to default settings.
+        Always wait this many seconds before transmitting a packet. 
+        Revert resets value to default settings.
 
 7.	Click Save to close the config window.
 
