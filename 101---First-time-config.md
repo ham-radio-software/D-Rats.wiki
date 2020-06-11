@@ -47,7 +47,7 @@ Press [ALT+P] to open the config window.
 	Revert resets value to default settings.
 
 	Force transmission delay: 
-	Always wait this many seconds before transmitting a packet. 
+	Amount of time to wait between transmissions in seconds (a positive number is a fixed delay, a negative value means 'randomly choose between 0 and X')
 	Revert resets value to default settings.
 
 7.	Click Save to close the config window.
