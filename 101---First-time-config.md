@@ -25,8 +25,8 @@ Note: This last point shall be done every time you change your Callsign to avoid
 
         _Note 1: These settings should be "by default" starting with version 0.3.6._
 
-        _Note 2: Pending on whether you are going to use the RADIO, the NET or even a TNC 
-you have to adjust so that the transfer is the most effective:_
+        _Note 2: Pending on whether you are going to use the RADIO, the NET or even a TNC_
+        _you have to adjust so that the transfer is the most effective:_
         _* 1.024 to NET, _
         _* 512 to RADIO or TNC_
 
