@@ -17,20 +17,20 @@ Press [ALT+P] to open the config window.
 	to avoid annoying yellow messages in the chat about checksum.    
         .
 
-3.	Under Appearance, type your callsign on the Notice Reg Ex line. 
+3.	Under Appearance, type your callsign on the Notice Reg Ex line, 
     *   To make callsign be noticed for upper and lower case, use enter your callsign, followed by (?i) .   
       .
 
 4.	Under Sounds, assign .wav files for each event (not available on Linux distros).   
        .
-5.	Under Messages, enable "Automatically Forward Messages".
+5.	Under Messages, enable "Automatically Forward Messages",
     * 	Set Queue flush interval to 30 seconds.
     * 	Set Station TTL to 600 seconds.
 
         Note: These settings should be "by default" starting with version 0.3.6.    
       .
    
-6.	Under Transfers, enable "Remote File Transfers".
+6.	Under Transfers, enable "Remote File Transfers",
     *	Set Warmup Length to 16.
     * 	Set Warmup Timeout to 0.   
 
