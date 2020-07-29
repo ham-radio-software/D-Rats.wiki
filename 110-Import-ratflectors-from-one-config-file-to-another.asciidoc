@@ -54,7 +54,7 @@ Note: Pay attention to not duplicate the [ports] section title. In addition, you
  ports_21 = False,net:w5mpz.org:9000,,True,False,USA NEW MEXICO Albuquerque
  ports_22 = False,net:nfl.ratflector.net:9000,,True,False,USA Northern Florida
  ports_23 = False,net:rat.gaampr.net:9000,,True,False,USA NW GA ARES
- ports_24 = True,net:k3pdr.dstargateway.org:9000,,True,False,USA PDRA K3PDR
+ ports_24 = True,net:50.199.92.162:9000,,True,False,USA PDRA K3PDR
  ports_25 = False,net:d-rats.wa7dre.org:9000,,True,False,USA Spokane Washington Digital Radio Enthusiasts
  ports_26 = False,net:StTammany.ratflector.com:9000,,True,False,USA St. Tammany Parish Ratflector & Maildrop
  ports_27 = False,net:tn.ratflector.com:9000,,True,False,USA TENNESSEE
