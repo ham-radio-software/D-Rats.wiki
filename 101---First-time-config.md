@@ -6,14 +6,14 @@ Press [ALT+P] to open the config window.
     * 	Be sure your callsign is correct.
     * 	Personalize the Sign-on, Sign-off and Ping reply messages.
  
-        Note: if you plan to use Winlink beware that the Callsign shall be matching your SSID on Winlink.    
+        Note: If you plan to use Winlink, beware that the Callsign should be match your SSID on Winlink.    
      .
 
 2.	Under "Gps config",
     *	Set your latitude and longitude.
     * 	Update your "default GPS comment" clicking the DPRS button and set an icon of your choice.   
         
-        Note: This last point shall be done every time you change your Callsign    
+        Note: This last point (clicking the DPRS button) shall be done every time you change your Callsign    
 	to avoid annoying yellow messages in the chat about checksum.    
         .
 
@@ -38,8 +38,8 @@ Press [ALT+P] to open the config window.
 
 	Note 2: Depending on whether you are going to use the RADIO, the NET or even a TNC    
 	you have to adjust so that the transfer is the most effective:    
-	:: 1.024 to NET,   
-	:: 512 to RADIO or TNC    
+	Use 1.024 for NET,   
+	Use 512 for RADIO or TNC    
 
 	Warmup Length: 
 	The number of bytes to prefix to each packet after a period of idle.    
