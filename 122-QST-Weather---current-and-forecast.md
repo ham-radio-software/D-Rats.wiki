@@ -101,5 +101,20 @@ Here is a conversion ruler of km/h to knots:
 ![Speed Conversion Ruler km/h and knots](https://cdn.inchcalculator.com/a/img/unit-conversion/knot-to-kilometer-per-hour-conversion-scale.png)   
 
 
+###
+Error on SSL certificate
+
+If after invoking openweather you see in on your debug.the following error:
+
+IOError: [Errno socket error] [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:581)
+
+
+you can force the use of http instead of from https:
+got to 
+     file->preferences->CHAT
+Edit the openweather uri changing http:// into http://
+
+in my case, on windows 10, it works in both cased (with and without the s)
+
 ***
-Edited 20200525
+Edited 20211001
