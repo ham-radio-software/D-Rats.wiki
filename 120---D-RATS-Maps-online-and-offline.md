@@ -74,3 +74,18 @@ Additional note: In case of the https://tile.openstreetmap.org/ the png files ar
 
 Notes from Glen Strecker:
 To use the maps, the BaseMap server URL needed to be changed from https;//a.tile.openstreetmap.org/ to https://a.tile.openstreetmap.de/. The .org site would not work. In order to use the other maps, cycle, landscape, or outdoors, you must first go to thunderforest.com and obtain their free API. The API string should read "?apikey=" followed by the API you obtain from their site. Report position timestamps on map should remain off unless you are wanting to use D-Rats in a mobile environment as it will create too much data.
+
+_____________________
+# Error of Map which don't get downloaded and SSL certificates errors in debug.log
+
+i noted that on my windows 10  the maps don't get downloaded due to some HTTPS certificate validation error. google it seems some issue related to outdated certificates on the windows system which should be updated, but i wasnt able to figure out how to to fix it.
+
+If you happen to get into such situation, you can this workaround :
+
+go to config panel -> preferences - maps
+
+and take out the "s" from the https urls, i.e.
+
+https://  --> http://
+
+in my case this worked for thunderforest maps.
