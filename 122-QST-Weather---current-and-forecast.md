@@ -101,8 +101,7 @@ Here is a conversion ruler of km/h to knots:
 ![Speed Conversion Ruler km/h and knots](https://cdn.inchcalculator.com/a/img/unit-conversion/knot-to-kilometer-per-hour-conversion-scale.png)   
 
 
-###
-Error on SSL certificate
+### Error on SSL certificate
 
 If after invoking openweather you see in on your debug.the following error:
 
