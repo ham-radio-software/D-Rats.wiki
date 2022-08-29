@@ -6,5 +6,10 @@ It also will contain notes of interest for D-Rats users.
 
 Any contribution is welcome!
 
+Selected content from [The WB8TYW Python 3 fork is in the process of being merged in.](https://github.com/wb8tyw/D-Rats/wiki)
+
 Thanks
 
+* [100---USER-SUPPORT-SECTION](https://github.com/ham-radio-software/D-Rats/wiki/100---USER-SUPPORT-SECTION)
+* [200---DEVELOPER-SECTION](https://github.com/ham-radio-software/D-Rats/wiki/200---DEVELOPER-SECTION)
+* [999-Formatting-references-for-wiki](https://github.com/ham-radio-software/D-Rats/wiki/999-Formatting-references-for-wiki)
