@@ -10,7 +10,7 @@ Selected content from [The WB8TYW Python 3 fork is in the process of being merge
 
 Thanks
 
-* [010 Information about the Ham Radio Software organization](https://github.com/ham-radio-software/D-Rats/wiki/010-Information-about-the-Ham-Radio-Software-organization)
-* [100---USER-SUPPORT-SECTION](https://github.com/ham-radio-software/D-Rats/wiki/100---USER-SUPPORT-SECTION)
-* [200---DEVELOPER-SECTION](https://github.com/ham-radio-software/D-Rats/wiki/200---DEVELOPER-SECTION)
-* [999-Formatting-references-for-wiki](https://github.com/ham-radio-software/D-Rats/wiki/999-Formatting-references-for-wiki)
+* [010   Information about the Ham Radio Software organization](https://github.com/ham-radio-software/D-Rats/wiki/010-Information-about-the-Ham-Radio-Software-organization)
+* [100   USER SUPPORT SECTION](https://github.com/ham-radio-software/D-Rats/wiki/100---USER-SUPPORT-SECTION)
+* [200   DEVELOPER SECTION](https://github.com/ham-radio-software/D-Rats/wiki/200---DEVELOPER-SECTION)
+* [999   Formatting references for wiki](https://github.com/ham-radio-software/D-Rats/wiki/999-Formatting-references-for-wiki)
