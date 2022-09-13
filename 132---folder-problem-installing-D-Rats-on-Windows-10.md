@@ -10,9 +10,9 @@ D-Rats complains of a missing folder (C:\Users\YOUR USER\OneDrive\Desktop\D-RATS
 - manually create the drats Share folder "D-RATS Shared" in:
      C:\Users\YOUR USER\OneDrive\Desktop\
 
-Now you have 2 optionsm, either:
+Now you have 2 options, either:
 - open D-Rats, and from Config menu select a folder of your choice for d-Rats downloads.
 - restart onedrive and force it not move or sync the folder you just created it
 
-NOTE: THIS GUIDE IS
+NOTE: THIS GUIDE could not solve the issue depending on your Windows 10 configuration.
 
