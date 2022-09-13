@@ -4,15 +4,15 @@
 
 # Symptoms
 D-Rats complains of a missing folder (C:\Users\YOUR USER\OneDrive\Desktop\D-RATS Shared) at the first run after the install.
+If you are running OneDrive, it moves the Desktop files to OneDrive and D-RATS fails on install. 
+i.e. the path to the default desktop location is moved from c:\users\username\Desktop to c:\users\username\OneDrive\Desktop
 
 # Solution
-- turn off OneDrive 
-- manually create the drats Share folder "D-RATS Shared" in:
+Manually create the drats Share folder "D-RATS Shared" in:
      C:\Users\YOUR USER\OneDrive\Desktop\
-
-Now you have 2 options, either:
-- open D-Rats, and from Config menu select a folder of your choice for d-Rats downloads.
-- restart onedrive and force it not move or sync the folder you just created it
+Start D-RATS
+Change the File-Preferences-Paths-Fle Trasnfer Path to c:\users\username\OneDrive\Desktop (or any other location)
+Close D-RATS
 
 NOTE: THIS GUIDE could not solve the issue depending on your Windows 10 configuration.
 
