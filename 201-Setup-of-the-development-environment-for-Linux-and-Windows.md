@@ -1,3 +1,76 @@
+# Introduction
+
+Always check [D-Rats README.md](https://github.com/ham-radio-software/D-Rats) for the most current information.
+
+This is a work in progress, please assist in keeping it up to date.
+
+Development of D-Rats is Linux oriented with Microsoft Windwos and Mac-OS, secondary.
+It should also work on any POSIX compatible plaform that has all the required libaries.
+
+On Microsoft Windows, we are using the Linux emulation package Msys2 Mingw currently.
+
+It should work on Cygwin, and there may be a way to get it to work on Windows Subsystem for Linux.
+Currently we do not have anyone testing those environments.
+
+One obstacle for native Microsoft Windows support is that we do not have a "signed" trusted source for a pre-built GTK 3 to use with the python.org distribution for Microsoft.
+
+There may also be commercial Python packages for some platforms that will run D-Rats, as those charge money for use on systems that could also be used for commercial work, not all of the developers we have would be able to test on them.
+
+If someone wants to volunteer for supporting and testing what we are not yet supporting that would be great.
+
+Old section below for now a lot is no longer applicable.
+
+# Dependency packages
+
+There are two types of dependency packages that can be used trusted and non-trusted.
+
+D-Rats and LZHUF are currently considered non-trusted packages.  We do not have a setup for managing secure signing of packages at this time, and it does not look like anything we would be doing soon.
+
+D-Rats must be designed so that any packages that are not supplied by the currently tested operating systems or Linux emulation vendors must be optional to running D-Rats.
+
+## Trusted dependency packages
+
+Trusted dependency packages come from an operating system vendor ora well known web site and are digitally signed with a signature that is verified by the normal installation package.
+
+## Non-trusted dependency packages
+
+Non-trusted dependency packages are packages directly obtained from sources like GitHub, PyPi, etc. that are not digitally signed and can be uploaded by anyone.
+
+If an attacker manages an exploit, which has happened before, where they can redirect network traffic through there own server, they can replace good packages with bad packages, and trick you into installing malware on your system, and since the signatures are not checked automatically this would not be detected.
+
+Pip installed packages are considered non-trusted, as anyone can create a free account on Pypi to add packages, and the packages are not signed.  There are a lot of counterfeit packages with similar names to legitimate packages on Pypi that will install malware, and from some reports that I have seen at the time of this writing, they are being replaced almost as fast as the Pypi maintainers find and remove them.
+
+As such Pip packages should normally never be installed or run in a elevated privilege context.
+
+And you have to be very careful about the pip packages that are selected for use.
+
+Pypi packages are needed for doing some of the Python packaging operations for D-rats.
+We must try our best to provide configuration files that will only install legitimate packages.
+
+To limit the potential damage that a bad Pip installed package can do, we strongly recommend using a [virtual environment](https://github.com/ham-radio-software/D-Rats/wiki/101.010-Running-D-Rats-in-a-Python-virtual-environment-and-PIP) for both creating python packages, and when installing D-rats using pip.
+
+
+# Special notes for Microsoft Windows
+
+Microsoft Windows has several environment variables for programs like D-Rats to use, and the are generally available for the Linux emulation layer as environment variables.  Some emulation layers will translate the environment variables to Posix path names, some like Msys2 will not.
+
+Programs running under Msys2 can generally use either Microsoft Windows file paths or Linux file paths.
+Msys2 can use both the backslash and forward slash as a directory delimiter in a path.
+Generally using a backslash in a Posix environment needs it to be doubled.
+
+### APPDATA
+
+This is for storing user data for an application.
+
+This data is considered roaming, where depending on the user configuration, it may be replicated to other computers that a user uses.
+
+APPDATA is where D-Rats looks for the D-RATS-EV directory.
+
+For testing multiple instance of D-Rats on a Microsoft Windows computer, you need to specify an alternate configuration file.
+
+`./d-rats.py -c $APPDATA/D-RATS-test`
+
+
 -----------------------
 Developing on Linux
 -----------------------
