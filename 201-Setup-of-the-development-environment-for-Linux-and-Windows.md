@@ -70,7 +70,16 @@ For testing multiple instance of D-Rats on a Microsoft Windows computer, you nee
 
 `./d-rats.py -c $APPDATA/D-RATS-test`
 
+# Debugging issues that only show up on a virtual environment.
 
+Issues show up in a virtual environment, mainly because the wrong assumptions are being made about the paths
+where items that need to be looked up reside.
+
+Python 3 appears to provide some libraries for this.  These may not be compatible with where D-Rats has stored those files.
+
+Since I am using Visual Studio code, I use the command `find d-rats_venv -name dplatform.py` to find the directory where most of the D-Rats source is and open that folder to make debugging changes.
+
+# Previous version, much probably does not apply:
 -----------------------
 Developing on Linux
 -----------------------
