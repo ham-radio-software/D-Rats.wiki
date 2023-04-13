@@ -4,8 +4,8 @@ Always check [D-Rats README.md](https://github.com/ham-radio-software/D-Rats) fo
 
 This is a work in progress, please assist in keeping it up to date.
 
-Development of D-Rats is Linux oriented with Microsoft Windwos and Mac-OS, secondary.
-It should also work on any POSIX compatible plaform that has all the required libaries.
+Development of D-Rats is Linux oriented with Microsoft Windows and Mac-OS, secondary.
+It should also work on any POSIX compatible plaform that has all the required libraries.
 
 On Microsoft Windows, we are using the Linux emulation package Msys2 Mingw currently.
 
@@ -26,11 +26,11 @@ There are two types of dependency packages that can be used trusted and non-trus
 
 D-Rats and LZHUF are currently considered non-trusted packages.  We do not have a setup for managing secure signing of packages at this time, and it does not look like anything we would be doing soon.
 
-D-Rats must be designed so that any packages that are not supplied by the currently tested operating systems or Linux emulation vendors must be optional to running D-Rats.
+D-Rats must be designed so that any package that is not supplied by the currently tested operating systems or Linux emulation vendors must be optional to running D-Rats.
 
 ## Trusted dependency packages
 
-Trusted dependency packages come from an operating system vendor ora well known web site and are digitally signed with a signature that is verified by the normal installation package.
+Trusted dependency packages come from an operating system vendor or a well known web site and are digitally signed with a signature that is verified by the normal installation package.
 
 ## Non-trusted dependency packages
 
@@ -38,16 +38,16 @@ Non-trusted dependency packages are packages directly obtained from sources like
 
 If an attacker manages an exploit, which has happened before, where they can redirect network traffic through there own server, they can replace good packages with bad packages, and trick you into installing malware on your system, and since the signatures are not checked automatically this would not be detected.
 
-Pip installed packages are considered non-trusted, as anyone can create a free account on Pypi to add packages, and the packages are not signed.  There are a lot of counterfeit packages with similar names to legitimate packages on Pypi that will install malware, and from some reports that I have seen at the time of this writing, they are being replaced almost as fast as the Pypi maintainers find and remove them.
+Pip installed packages are considered non-trusted, as anyone can create a free account on PyPi to add packages, and the packages are not signed.  There are a lot of counterfeit packages with similar names to legitimate packages on PyPi that will install malware, and from some reports that I have seen at the time of this writing, they are being replaced almost as fast as the PyPi maintainers find and remove them.
 
 As such Pip packages should normally never be installed or run in a elevated privilege context.
 
 And you have to be very careful about the pip packages that are selected for use.
 
-Pypi packages are needed for doing some of the Python packaging operations for D-rats.
+PyPi packages are needed for doing some of the Python packaging operations for D-rats.
 We must try our best to provide configuration files that will only install legitimate packages.
 
-To limit the potential damage that a bad Pip installed package can do, we strongly recommend using a [virtual environment](https://github.com/ham-radio-software/D-Rats/wiki/101.010-Running-D-Rats-in-a-Python-virtual-environment-and-PIP) for both creating python packages, and when installing D-rats using pip.
+To limit the potential damage that a bad Pip installed package can do, we strongly recommend using a [virtual environment](https://github.com/ham-radio-software/D-Rats/wiki/101.010-Running-D-Rats-in-a-Python-virtual-environment-and-PIP) for both creating python packages, and when installing D-Rats using pip.
 
 
 # Special notes for Microsoft Windows
@@ -72,8 +72,7 @@ For testing multiple instance of D-Rats on a Microsoft Windows computer, you nee
 
 # Debugging issues that only show up on a virtual environment.
 
-Issues show up in a virtual environment, mainly because the wrong assumptions are being made about the paths
-where items that need to be looked up reside.
+Issues show up in a virtual environment, mainly because the wrong assumptions are being made about the paths where items that need to be looked up reside.
 
 Python 3 appears to provide some libraries for this.  These may not be compatible with where D-Rats has stored those files.
 
