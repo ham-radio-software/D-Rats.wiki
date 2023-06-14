@@ -63,7 +63,7 @@ For a complete list of options:
 `options:`
   `-h, --help            show this help message and exit`
   `-c CONFIG, --config CONFIG`
-                        ``Use alternate configuration directory (default: C:/Users/mauri/AppData/Roaming/D-RATS-EV)`
+                        ``Use alternate configuration directory (default: C:/Users/xxxxxxxxx/AppData/Roaming/D-RATS-EV)`
   `--loglevel LOGLEVEL   LOGLEVEL TO TEST WITH (default: INFO)`
   `-d, --debug           Show debug messages on stdout (default: False)`
   `-C, --console         Run in console mode only (default: False)`
