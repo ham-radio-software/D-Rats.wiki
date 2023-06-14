@@ -57,16 +57,15 @@ The d-rats_repeater.py can be execute in console mode:
 
 For a complete list of options:
 
-`
-./d-rats_repeater.py --help
-usage: d-rats_repeater.py [-h] [-c CONFIG] [--loglevel LOGLEVEL] [-d] [-C] [-L LOG_PATH]
+`./d-rats_repeater.py --help`
+`usage: d-rats_repeater.py [-h] [-c CONFIG] [--loglevel LOGLEVEL] [-d] [-C] [-L LOG_PATH]`
 
-options:
-  -h, --help            show this help message and exit
-  -c CONFIG, --config CONFIG
-                        `Use alternate configuration directory (default: C:/Users/mauri/AppData/Roaming/D-RATS-EV)
-  --loglevel LOGLEVEL   LOGLEVEL TO TEST WITH (default: INFO)
-  -d, --debug           Show debug messages on stdout (default: False)
-  -C, --console         Run in console mode only (default: False)
-  -L LOG_PATH, --log LOG_PATH
-                        `Use alternate log file directory (default: None)
+`options:`
+  `-h, --help            show this help message and exit`
+  `-c CONFIG, --config CONFIG`
+                        ``Use alternate configuration directory (default: C:/Users/mauri/AppData/Roaming/D-RATS-EV)`
+  `--loglevel LOGLEVEL   LOGLEVEL TO TEST WITH (default: INFO)`
+  `-d, --debug           Show debug messages on stdout (default: False)`
+  `-C, --console         Run in console mode only (default: False)`
+  `-L LOG_PATH, --log LOG_PATH`
+                        ``Use alternate log file directory (default: None)`
