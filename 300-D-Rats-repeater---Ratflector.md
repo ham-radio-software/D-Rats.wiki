@@ -23,19 +23,30 @@ On Linux:
 
 The structure of the configuration file is:
 
-`[settings]
-devices = []
-acceptnet = True
-netport = 9000
-id = IZ2XI
-idfreq = 30
-require_auth = False
-trust_local = True
-gpsport = 9500
-state = True
+`[settings]`
 
-[tweaks]
-allow_gps =`
+`devices = []`
+
+`acceptnet = True`
+
+`netport = 9000`
+
+`id = IZ2XI`
+
+`idfreq = 30`
+
+`require_auth = False`
+
+`trust_local = True`
+
+`gpsport = 9500`
+
+`state = True`
+
+`[tweaks]`
+
+`allow_gps =`
+
 
 
 ## Executing in console
