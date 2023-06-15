@@ -9,52 +9,54 @@ _**It is assumed that proper security measures are put in place to protect the P
 
 ## Executing D-Rats with GUI
 
-Launch `d-rats_repeater.py `and fill-in the configuration windows, then click on "on" or "off" to start the repeater.
+Launch `d-rats_repeater.py `and fill-in the configuration windows, 
+then click on "on" or "off" to start the repeater.
 
 ![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/4be4552d-29ab-4aff-b166-89f6696d218e)
 
 ## Configuration file
 
 On Ms-windows the config file and repeater log are  saved in: 
-C:/Users/_USERNAME_/AppData/Roaming/D-RATS-EV
+`C:/Users/_USERNAME_/AppData/Roaming/D-RATS-EV`
 
 On Linux:
-[to be completed]
+`[to be completed]`
 
 The structure of the configuration file is:
 
-` [settings]`
- `devices = []`
- `acceptnet = True`
- `netport = 9000`
- `id = IZ2XI`
- `idfreq = 30`
- `require_auth = False`
- `trust_local = True`
- `gpsport = 9500`
- `state = True`
- `[tweaks]`
- `allow_gps =`
-
-
+``` [settings]
+ devices = []
+ acceptnet = True
+ netport = 9000
+ id = IZ2XI
+ idfreq = 30
+ require_auth = False
+ trust_local = True
+ gpsport = 9500
+ state = True
+ [tweaks]
+ allow_gps =
+```
 
 ## Executing in console
 
-The d-rats_repeater.py can be execute in console mode:
+The d-rats_repeater.py can be executed in console mode:
 
 `./d-rats_repeater.py --debug -C --loglevel 5`
 
 For a complete list of options:
 
-`./d-rats_repeater.py --help`
-`usage: d-rats_repeater.py [-h] [-c CONFIG] [--loglevel LOGLEVEL] [-d] [-C] [-L LOG_PATH]`
+```
+./d-rats_repeater.py --help
+ usage: d-rats_repeater.py [-h] [-c CONFIG] [--loglevel LOGLEVEL] [-d] [-C] [-L LOG_PATH]
 
-`options:`
-  `-h, --help            show this help message and exit`
-  `-c CONFIG, --config CONFIG`
-                        ``Use alternate configuration directory (default: C:/Users/xxxxxxxxx/AppData/Roaming/D-RATS-EV)`
-  `--loglevel LOGLEVEL   LOGLEVEL TO TEST WITH (default: INFO)`
-  `-d, --debug           Show debug messages on stdout (default: False)`
-  `-C, --console         Run in console mode only (default: False)`
-  `-L LOG_PATH, --log LOG_PATH`
-                        ``Use alternate log file directory (default: None)`
+options:
+  -h, --help            show this help message and exit
+  -c CONFIG, --config CONFIG
+                        Use alternate configuration directory (default: C:/Users/xxxxxxxxx/AppData/Roaming/D-RATS-EV)
+  --loglevel LOGLEVEL   LOGLEVEL TO TEST WITH (default: INFO)
+  -d, --debug           Show debug messages on stdout (default: False)
+  -C, --console         Run in console mode only (default: False)
+  -L LOG_PATH, --log LOG_PATH
+                        Use alternate log file directory (default: None)
+```
