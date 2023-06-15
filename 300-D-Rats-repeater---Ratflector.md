@@ -2,10 +2,13 @@
 ## Prerequisites
 In order to expose the D-Rats repeater service on the internet you will need to get a proper internet access.
 
-As a minimum it is required to have a PC (linux, Ms-Windows or Mac) able to execute D-Rats connected to internet with a public IP and a TCP/IP port.
+As a minimum, it is required to have a PC (linux, Ms-Windows or Mac):
+- able to execute D-Rats 
+- connected to internet 
+- with a public IP and a TCP/IP port.
 The standard port is 9000, but it can be changed to a different number if needed.
 
-_**It is assumed that proper security measures are put in place to protect the PC as well as other devices connected to same network.**_
+_**It is assumed that proper security measures are put in place to protect the PC as well as other devices connected to the same network.**_
 
 ## Executing D-Rats with GUI
 
