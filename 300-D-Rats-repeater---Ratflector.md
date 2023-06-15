@@ -64,3 +64,14 @@ options:
   -L LOG_PATH, --log LOG_PATH
                         Use alternate log file directory (default: None)
 ```
+
+
+## Authentication
+A basic authentican can be setup setting the "require authentication" flag.
+
+This will require people to configure D-RATS with a password in order to connect. 
+
+This needs to setup in the working directory of the repeater a file named
+`users.txt ` with a list of users and password in this format:
+KK7DS p4ssw0rd1
+K7TAY p4ssw0rd2
