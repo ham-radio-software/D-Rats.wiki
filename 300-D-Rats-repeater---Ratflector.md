@@ -73,5 +73,6 @@ This will require people to configure D-RATS with a password in order to connect
 
 This needs to setup in the working directory of the repeater a file named
 `users.txt ` with a list of users and password in this format:
-KK7DS p4ssw0rd1
-K7TAY p4ssw0rd2
+```
+IZ1LXI p4ssw0rd1
+AB01CD p4ssw0rd2```
