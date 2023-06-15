@@ -49,7 +49,7 @@ The d-rats_repeater.py can be executed in console mode:
 
 For a complete list of options:
 
-```
+```console
 ./d-rats_repeater.py --help
  usage: d-rats_repeater.py [-h] [-c CONFIG] [--loglevel LOGLEVEL] [-d] [-C] [-L LOG_PATH]
 
