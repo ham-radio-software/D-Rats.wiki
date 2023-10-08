@@ -58,6 +58,10 @@ Programs running under Msys2 can generally use either Microsoft Windows file pat
 Msys2 can use both the backslash and forward slash as a directory delimiter in a path.
 Generally using a backslash in a Posix environment needs it to be doubled.
 
+A big problem that will sneak up on you in Microsoft Windows is that many of the text editing tools will save files with what is called "Windows line endings" or "carriage return/Linefeed" endings.  D-Rats needs linefeeds for line endings.  You have to make sure that your tools are not resulting in submitting patches with the wrong line endings.
+
+Most modern Windows tools will properly handle text files with linefeed line endings, contrary to popular rumors.
+
 ### APPDATA
 
 This is for storing user data for an application.
