@@ -1,37 +1,112 @@
 # Known configurations of D-Rats to enable radio communications
 
-## Serial speed setup for different Radios
-
-```
- IC-U82          9600
- IC-V82          9600
- IC-91AD        38400
- IC-92AD        38400
- IC-2200         9600
- IC-2820         9600
- ID-800H         9600
- ID-31           9600
- ID-51           9600
- ID-5100         9600
- IC 9700
-```
- 
-# Configurations to apply on the radio
-
-## ID-51 / ID-31
-* DV Set > DV Data TX = Auto
-* GPS > GPS TX Mode = OFF
-* GPS > GPS Auto TX = OFF
-* GPS > GPS Set > GPS Out
-
-## ID-5100
-* D-Rats works with both with the GPS enabled and disabled
-
 ## IC-9700
 * Set radio mode to DV 
 * COM port if NOT the same used by the IC9700 programming software, IC9700 driver creates two COM ports.
 
+## ID-51 Plus (Fast Data)
+Serial speed in D Rats: 9600 
+Note: Fast Data only works with another ID-51A Plus or ID-5100A with firmware update)
 
+* GPS>GPS SET>GPS Select>OFF, 
+* GPS>GPS TX Mode = OFF, 
+* GPS>GPS Auto TX = OFF, 
+* GPS>GPS Set>GPS Out = OFF, 
+* DV Set>DV Data TX = Auto, 
+* DV SET>DV Fast Data>Fast Data>ON, 
+* Function>CI-V>CI-V (Data Jack)>OFF
+
+ID-51 Plus (Slow Data)
+Serial speed in D Rats:9600 
+* GPS>GPS SET>GPS Select>OFF
+* GPS>GPS TX Mode = OFF
+* GPS>GPS Auto TX = OFF
+* GPS>GPS Set>GPS Out = OFF
+* DV Set>DV Data TX = Auto
+* DV SET>DV Fast Data>Fast Data>OFF
+* Function>CI-V>CI-V (Data Jack)>OFF
+
+## ID31A/51A (Standard Edition)
+Serial speed in D Rats:9600
+* DV Set > DV Data TX = Auto
+* GPS>GPS SET>GPS Select>OFF
+* GPS>GPS TX Mode = OFF
+* GPS>GPS Auto TX = OFF
+* GPS>GPS Set>GPS Out = OFF
+
+## ID-5100A 
+Serial speed in D Rats: 9600 
+* Function>Data Speed=9600, 
+* DV Set>DV Data TX=Auto,
+* D-Rats works both with the GPS enabled and disabled
+
+
+## IC-7100A 
+Serial speed in D Rats: 9600 
+Using a USB Cable: 
+* GPS>GPS Select=OFF
+* GPS>GPS TX Mode=OFF
+* GPS>GPS Auto TX=OFF
+* Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS
+Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
+Using a Data Cable: GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,
+Connectors>USB2/DATA1Function>Data1 Function=DV Data, Connectors>USB2/Data1 Function>GPS
+Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
+
+## IC-80AD 
+Serial speed in D Rats: 9600 
+* DATATX = AUTO
+* GPS-TX = OFF
+* GPS.ATX = OFF
+
+## IC-U82 
+Serial speed in D Rats: 9600 
+* ATX = ATXON
+* SPD = SPD96
+
+## IC-V82
+Serial speed in D Rats: 9600 
+* ATX = ATXON
+* SPD = SPD96
+
+## IC-91AD 
+Serial speed in D Rats: 38400 
+* DV DATA TX = AUTO
+* GPS TX = DISABLED
+* GPS AUTO TX = OFF
+
+## IC-92AD 
+Serial speed in D Rats: 38400 
+* DV DATA TX = AUTO
+* GPS TX = DISABLED
+* GPS AUTO TX = OFF
+
+## IC-2200 
+Serial speed in D Rats: 9600 
+* ATX = ATXON
+* SPD = SPD96
+
+## IC-2820 
+Serial speed in D Rats: 9600 
+* DV DATA TX = AUTO
+* GPS TX = DISABLED
+* GPS AUTO TX = OFF, UT123 must be installed
+
+## ID-800H 
+Serial speed in D Rats: 9600 
+* DVT = DVTAT
+* SPD = SPD96
+
+## ID-880H 
+Serial speed in D Rats: 9600 
+* DATATX = AUTO
+* GPS-TX = OFF
+* GPS.ATX = OFF
+
+## ID-1
+Serial speed in D Rats: 19200 
+* DV DATA TX = AUTO
+* Shall not use PC application
 
 ## Important note!
 If you have a different setup or a different radio which works with D-Rats please get in touch with us so we can enrich this wiki with your input!
