@@ -48,11 +48,17 @@ Using a USB Cable:
 * GPS>GPS Select=OFF
 * GPS>GPS TX Mode=OFF
 * GPS>GPS Auto TX=OFF
-* Connectors>USB2/DATA1Function>USB2 Function=DV Data, Connectors>USB2/Data1 Function>GPS
-Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
-Using a Data Cable: GPS>GPS Select=OFF, GPS>GPS TX Mode=OFF, GPS>GPS Auto TX=OFF,
-Connectors>USB2/DATA1Function>Data1 Function=DV Data, Connectors>USB2/Data1 Function>GPS
-Out=OFF, Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
+* Connectors>USB2/DATA1Function>USB2 Function=DV Data
+* Connectors>USB2/Data1 Function>GPS Out=OFF
+* Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
+
+Using a Data Cable: 
+* GPS>GPS Select=OFF
+* GPS>GPS TX Mode=OFF
+* GPS>GPS Auto TX=OFF
+* Connectors>USB2/DATA1Function>Data1 Function=DV Data
+* Connectors>USB2/Data1 Function>GPS Out=OFF
+* Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
 
 ## IC-80AD 
 Serial speed in D Rats: 9600 
