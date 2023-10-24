@@ -4,7 +4,8 @@
 * Set radio mode to DV 
 * COM port if NOT the same used by the IC9700 programming software, IC9700 driver creates two COM ports.
 
-## ID-51 Plus (Fast Data)
+## ID-51 Plus 
+### ID-51 Plus (Fast Data)
 Serial speed in D Rats: 9600 
 Note: Fast Data only works with another ID-51A Plus or ID-5100A with firmware update)
 
@@ -16,7 +17,7 @@ Note: Fast Data only works with another ID-51A Plus or ID-5100A with firmware up
 * DV SET>DV Fast Data>Fast Data>ON, 
 * Function>CI-V>CI-V (Data Jack)>OFF
 
-ID-51 Plus (Slow Data)
+### ID-51 Plus (Slow Data)
 Serial speed in D Rats:9600 
 * GPS>GPS SET>GPS Select>OFF
 * GPS>GPS TX Mode = OFF
@@ -26,7 +27,7 @@ Serial speed in D Rats:9600
 * DV SET>DV Fast Data>Fast Data>OFF
 * Function>CI-V>CI-V (Data Jack)>OFF
 
-## ID31A/51A (Standard Edition)
+## ID-31A / ID-51A (Standard Edition)
 Serial speed in D Rats:9600
 * DV Set > DV Data TX = Auto
 * GPS>GPS SET>GPS Select>OFF
