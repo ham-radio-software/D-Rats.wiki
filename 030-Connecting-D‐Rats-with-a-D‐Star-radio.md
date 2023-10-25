@@ -59,6 +59,9 @@ Using a Data Cable:
 ## IC-9700
 * Set radio mode to DV 
 * COM port if NOT the same used by the IC9700 programming software, IC9700 driver creates two COM ports.
+
+The following are two configuration settings provided by Edfel KP4AJ which are known to work with D-Rats:
+
 ![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/2a7263fa-6ebf-41b8-877b-b5f4f37f08b8)
 ![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/acc998bc-4346-4c39-a433-8a0ec631144d)
 
