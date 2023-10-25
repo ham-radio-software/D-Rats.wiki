@@ -1,8 +1,5 @@
 # Known configurations of D-Rats to enable radio communications
 
-## IC-9700
-* Set radio mode to DV 
-* COM port if NOT the same used by the IC9700 programming software, IC9700 driver creates two COM ports.
 
 ## ID-51 Plus 
 ### ID-51 Plus (Fast Data)
@@ -41,7 +38,6 @@ Serial speed in D Rats: 9600
 * DV Set>DV Data TX=Auto,
 * D-Rats works both with the GPS enabled and disabled
 
-
 ## IC-7100A 
 Serial speed in D Rats: 9600 
 Using a USB Cable: 
@@ -59,6 +55,13 @@ Using a Data Cable:
 * Connectors>USB2/DATA1Function>Data1 Function=DV Data
 * Connectors>USB2/Data1 Function>GPS Out=OFF
 * Connectors>USB2/Data1 Function>DV Data/GPS Out Baud=9600
+
+## IC-9700
+* Set radio mode to DV 
+* COM port if NOT the same used by the IC9700 programming software, IC9700 driver creates two COM ports.
+![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/2a7263fa-6ebf-41b8-877b-b5f4f37f08b8)
+![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/acc998bc-4346-4c39-a433-8a0ec631144d)
+
 
 ## IC-80AD 
 Serial speed in D Rats: 9600 
@@ -94,10 +97,11 @@ Serial speed in D Rats: 9600
 * SPD = SPD96
 
 ## IC-2820 
+Note:  UT123 must be installed
 Serial speed in D Rats: 9600 
 * DV DATA TX = AUTO
 * GPS TX = DISABLED
-* GPS AUTO TX = OFF, UT123 must be installed
+* GPS AUTO TX = OFF
 
 ## ID-800H 
 Serial speed in D Rats: 9600 
