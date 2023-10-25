@@ -64,7 +64,7 @@ The following are two configuration settings provided by Edfel KP4AJ which are k
 
 ![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/2a7263fa-6ebf-41b8-877b-b5f4f37f08b8)
 ![image](https://github.com/ham-radio-software/D-Rats/assets/7696314/acc998bc-4346-4c39-a433-8a0ec631144d)
-
+Note:  normal settings have been able to QSO FT8 mode (2M) and VarAC (VARA FM) also 2M as well as packet (soundmodem) and WinLink. In case of VarAC and WinLink IC9700 radio settings use FM instead of DV.
 
 ## IC-80AD 
 Serial speed in D Rats: 9600 
