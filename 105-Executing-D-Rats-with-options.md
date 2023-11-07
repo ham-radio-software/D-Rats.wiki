@@ -6,7 +6,8 @@ options:
   -h, --help            show this help message and exit
   -c CONFIG, --config CONFIG
                         Use alternate configuration directory (default:
-                        /Users/maurizio/.d-rats-ev)
+                        On MacOs: /Users/YOUR USERNAME/.d-rats-ev)
+
   --loglevel LOGLEVEL   LOGLEVEL TO TEST WITH (default: INFO)
   -p, --profile         Enable profiling (default: False)
   -s, --safe            Safe mode (ignore configuration) (default: False)
