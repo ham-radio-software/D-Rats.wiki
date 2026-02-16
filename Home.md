@@ -6,7 +6,7 @@ It also will contain notes of interest for D-Rats users.
 
 Any contribution is welcome!
 
-Selected content from [The WB8TYW Python 3 fork is in the process of being merged in.](https://github.com/wb8tyw/D-Rats/wiki)
+Please Join this project to contribute.
 
 Thanks
 
