@@ -16,3 +16,4 @@ Thanks
 * [100     USER SUPPORT SECTION](https://github.com/ham-radio-software/D-Rats/wiki/100---USER-SUPPORT-SECTION)
 * [200     DEVELOPER SECTION](https://github.com/ham-radio-software/D-Rats/wiki/200---DEVELOPER-SECTION)
 * [999     Formatting references for wiki](https://github.com/ham-radio-software/D-Rats/wiki/999-Formatting-references-for-wiki)
+* [References for this project](https://github.com/ham-radio-software/D-Rats/wiki/References-and-related-projects)
